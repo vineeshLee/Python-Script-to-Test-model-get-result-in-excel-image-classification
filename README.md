@@ -1,0 +1,1 @@
+# Python-Script-to-Test-model-get-result-in-excel-image-classification
